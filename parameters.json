@@ -1,0 +1,454 @@
+{
+	"metadata": {
+		"defaultName": "Циркуляционные насосы CNP TD DN32-150",
+		"description": "Циркуляционные насосы CNP TD DN32-150",
+		"version": "0.0.1",
+		"author": "Эпов Алексей"
+	},
+	"styleParameters": [
+		{
+			"name": "General",
+			"text": "Общие",
+			"params": [
+				{
+					"name": "Material",
+					"text": "Материал",
+					"type": "Id",
+					"entityTypeId": "0abcb18f-0aaf-4509-bf89-5c5fad9d5d8b"
+				},
+				{
+					"name": "NominalDiameter",
+					"text": "Номинальный диаметр",
+					"type": "UserEnum",
+					"default": "DN32",
+					"items": [
+						{
+							"key": "DN32",
+							"text": "DN32"
+						},
+						{
+							"key": "DN40",
+							"text": "DN40"
+						},
+						{
+							"key": "DN50",
+							"text": "DN50"
+						},
+						{
+							"key": "DN65",
+							"text": "DN65"
+						},
+						{
+							"key": "DN80",
+							"text": "DN80"
+						},
+						{
+							"key": "DN100",
+							"text": "DN100"
+						},
+						{
+							"key": "DN125",
+							"text": "DN125"
+						},
+						{
+							"key": "DN150",
+							"text": "DN150"
+						}							
+					]
+				},
+				{
+					"name": "HeightMax_32",
+					"text": "Напор максимальный, м",
+					"type": "UserEnum",
+					"default": "Hmax_18",
+					"items": [
+						{
+							"key": "Hmax_18",
+							"text": "18"
+						},
+						{
+							"key": "Hmax_21",
+							"text": "21"
+						},
+						{
+							"key": "Hmax_25",
+							"text": "25"
+						},
+						{
+							"key": "Hmax_32",
+							"text": "32"
+						},
+						{
+							"key": "Hmax_38",
+							"text": "38"
+						},
+						{
+							"key": "Hmax_50",
+							"text": "50"
+						}
+					]
+				},
+				{
+					"name": "HeightMax_40",
+					"text": "Напор максимальный, м",
+					"type": "UserEnum",
+					"default": "Hmax_16",
+					"items": [
+						{
+							"key": "Hmax_16",
+							"text": "16"
+						},
+						{
+							"key": "Hmax_18",
+							"text": "18"
+						},
+						{
+							"key": "Hmax_20",
+							"text": "20"
+						},
+						{
+							"key": "Hmax_25",
+							"text": "25"
+						},
+						{
+							"key": "Hmax_30",
+							"text": "30"
+						},
+						{
+							"key": "Hmax_36",
+							"text": "36"
+						},
+						{
+							"key": "Hmax_48",
+							"text": "48"
+						}
+					]
+				},
+				{
+					"name": "HeightMax_50",
+					"text": "Напор максимальный, м",
+					"type": "UserEnum",
+					"default": "Hmax_12",
+					"items": [
+						{
+							"key": "Hmax_12",
+							"text": "12"
+						},
+						{
+							"key": "Hmax_15",
+							"text": "15"
+						},
+						{
+							"key": "Hmax_18",
+							"text": "18"
+						},
+						{
+							"key": "Hmax_24",
+							"text": "24"
+						},
+						{
+							"key": "Hmax_28",
+							"text": "28"
+						},
+						{
+							"key": "Hmax_32",
+							"text": "32"
+						},
+						{
+							"key": "Hmax_35",
+							"text": "35"
+						},
+						{
+							"key": "Hmax_38",
+							"text": "38"
+						},
+						{
+							"key": "Hmax_40",
+							"text": "40"
+						},
+						{
+							"key": "Hmax_50",
+							"text": "50"
+						},
+						{
+							"key": "Hmax_60",
+							"text": "60"
+						},
+						{
+							"key": "Hmax_70",
+							"text": "70"
+						},
+						{
+							"key": "Hmax_81",
+							"text": "81"
+						}
+					]
+				},
+				{
+					"name": "HeightMax_65",
+					"text": "Напор максимальный, м",
+					"type": "UserEnum",
+					"default": "Hmax_15",
+					"items": [
+						{
+							"key": "Hmax_15",
+							"text": "15"
+						},
+						{
+							"key": "Hmax_19",
+							"text": "19"
+						},
+						{
+							"key": "Hmax_22",
+							"text": "22"
+						},
+						{
+							"key": "Hmax_30",
+							"text": "30"
+						},
+						{
+							"key": "Hmax_34",
+							"text": "34"
+						},
+						{
+							"key": "Hmax_36",
+							"text": "36"
+						},
+						{
+							"key": "Hmax_40",
+							"text": "40"
+						},
+						{
+							"key": "Hmax_48",
+							"text": "48"
+						},
+						{
+							"key": "Hmax_50",
+							"text": "50"
+						},
+						{
+							"key": "Hmax_61",
+							"text": "61"
+						},
+						{
+							"key": "Hmax_67",
+							"text": "67"
+						},
+						{
+							"key": "Hmax_83",
+							"text": "83"
+						}
+					]
+				},
+				{
+					"name": "HeightMax_80",
+					"text": "Напор максимальный, м",
+					"type": "UserEnum",
+					"default": "Hmax_13",
+					"items": [
+						{
+							"key": "Hmax_13",
+							"text": "13"
+						},
+						{
+							"key": "Hmax_18",
+							"text": "18"
+						},
+						{
+							"key": "Hmax_22",
+							"text": "22"
+						},
+						{
+							"key": "Hmax_28",
+							"text": "28"
+						},
+						{
+							"key": "Hmax_30",
+							"text": "30"
+						},
+						{
+							"key": "Hmax_38",
+							"text": "38"
+						},
+						{
+							"key": "Hmax_40",
+							"text": "40"
+						},
+						{
+							"key": "Hmax_48",
+							"text": "48"
+						},
+						{
+							"key": "Hmax_54",
+							"text": "54"
+						},
+						{
+							"key": "Hmax_67",
+							"text": "67"
+						}
+					]
+				},
+				{
+					"name": "HeightMax_100",
+					"text": "Напор максимальный, м",
+					"type": "UserEnum",
+					"default": "Hmax_9",
+					"items": [
+						{
+							"key": "Hmax_9",
+							"text": "9"
+						},
+						{
+							"key": "Hmax_15",
+							"text": "15"
+						},
+						{
+							"key": "Hmax_17",
+							"text": "17"
+						},
+						{
+							"key": "Hmax_22",
+							"text": "22"
+						},
+						{
+							"key": "Hmax_27",
+							"text": "27"
+						},
+						{
+							"key": "Hmax_33",
+							"text": "33"
+						},
+						{
+							"key": "Hmax_40",
+							"text": "40"
+						},
+						{
+							"key": "Hmax_48",
+							"text": "48"
+						},
+						{
+							"key": "Hmax_52",
+							"text": "52"
+						}
+					]
+				},
+				{
+					"name": "HeightMax_125",
+					"text": "Напор максимальный, м",
+					"type": "UserEnum",
+					"default": "Hmax_11",
+					"items": [
+						{
+							"key": "Hmax_11",
+							"text": "11"
+						},
+						{
+							"key": "Hmax_14",
+							"text": "14"
+						},
+						{
+							"key": "Hmax_18",
+							"text": "18"
+						},
+						{
+							"key": "Hmax_22",
+							"text": "22"
+						},
+						{
+							"key": "Hmax_28",
+							"text": "28"
+						},
+						{
+							"key": "Hmax_32",
+							"text": "32"
+						},
+						{
+							"key": "Hmax_40",
+							"text": "40"
+						},
+						{
+							"key": "Hmax_48",
+							"text": "48"
+						}
+					]
+				},
+				{
+					"name": "HeightMax_150",
+					"text": "Напор максимальный, м",
+					"type": "UserEnum",
+					"default": "Hmax_12_5",
+					"items": [
+						{
+							"key": "Hmax_12_5",
+							"text": "12.5"
+						},
+						{
+							"key": "Hmax_17",
+							"text": "17"
+						},
+						{
+							"key": "Hmax_21",
+							"text": "21"
+						},
+						{
+							"key": "Hmax_25",
+							"text": "25"
+						},
+						{
+							"key": "Hmax_33",
+							"text": "33"
+						},
+						{
+							"key": "Hmax_40",
+							"text": "40"
+						},
+						{
+							"key": "Hmax_50",
+							"text": "50"
+						}
+					]
+				}
+			]
+		}
+	],
+	"ports": [
+		{
+			"name": "InletPort",
+			"text": "Всасывающий патрубок",
+			"flowDirection": "Inlet",
+			"systemCategories": [
+				"DomesticColdWater",
+				"DomesticHotWater",
+				"Firewater",
+				"Heating",
+				"IndustrialColdWater",
+				"IndustrialHotWater",
+				"OtherPipeSystem"
+			]
+		},
+		{
+			"name": "OutletPort",
+			"text": "Напорный патрубок",
+			"flowDirection": "Outlet",
+			"systemCategories": [
+				"DomesticColdWater",
+				"DomesticHotWater",
+				"Firewater",
+				"Heating",
+				"IndustrialColdWater",
+				"IndustrialHotWater",
+				"OtherPipeSystem"
+			]
+		},
+		{
+			"name": "PowerSupply",
+			"text": "Электропитание",
+			"flowDirection": "Outlet",
+			"systemCategories": [
+				"LightingCircuit",
+				"PowerCircuit",
+				"OtherElectricalSystem"
+			]
+		}				
+	]
+}
